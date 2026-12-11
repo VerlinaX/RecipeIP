@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:height="40dp" android:viewportHeight="100"
+    android:viewportWidth="100" android:width="40dp">
+
+    <!-- Фон -->
+    <path
+        android:fillColor="?attr/appThemeSurface"
+        android:pathData="M0,0 H100 V100 H0 Z" />
+
+    <!-- Стрелка назад -->
+    <path
+        android:fillColor="?attr/appThemeSurface"
+        android:strokeColor="?attr/appThemeStroke"
+        android:strokeWidth="6"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round"
+        android:pathData="M44,24 C40,30 30,42 22,50 C30,58 40,70 44,76" />
+
+    <!-- Хвост -->
+    <path
+        android:fillColor="?attr/appThemeSurface"
+        android:strokeColor="?attr/appThemeStroke"
+        android:strokeWidth="6"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round"
+        android:pathData="M23,50 H80" />
+</vector>

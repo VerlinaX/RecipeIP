@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+
+    <color name="light_background">#FAF8F5</color>
+    <color name="light_surface">#FFFFFF</color>
+    <color name="light_text_primary">#1E1B18</color>
+    <color name="light_text_secondary">#6E655F</color>
+    <color name="light_stroke">#B8AA98</color>
+    <color name="light_accent">#A8E6CF</color>
+
+    <!-- Тёмная тема -->
+    <color name="dark_background">#141318</color>
+    <color name="dark_surface">#1F1D26</color>
+    <color name="dark_text_primary">#F3EFFA</color>
+    <color name="dark_text_secondary">#A69EB8</color>
+    <color name="dark_stroke">#4E4761</color>
+    <color name="dark_accent">#7C5CFF</color>
+</resources>

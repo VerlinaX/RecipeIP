@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:height="40dp" android:viewportHeight="100"
+    android:viewportWidth="100" android:width="40dp">
+
+    <path
+        android:fillColor="?attr/appThemeSurface"
+        android:pathData="M0,0 H100 V100 H0 Z" />
+
+    <!-- Корпус карандаша (вытянут по диагонали) -->
+    <path
+        android:fillColor="?attr/appThemeSurface"
+        android:strokeColor="?attr/appThemeStroke"
+        android:strokeWidth="6"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round"
+        android:pathData="M20,70 L68,22 L80,34 L32,82 L18,84 Z" />
+
+    <!-- Кончик грифеля -->
+    <path
+        android:fillColor="?attr/appThemeSurface"
+        android:strokeColor="?attr/appThemeStroke"
+        android:strokeWidth="6"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round"
+        android:pathData="M68,22 L80,34" />
+
+    <!-- Ластик -->
+    <path
+        android:fillColor="?attr/appThemeSurface"
+        android:strokeColor="?attr/appThemeStroke"
+        android:strokeWidth="6"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round"
+        android:pathData="M56,34 L68,46" />
+</vector>

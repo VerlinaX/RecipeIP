@@ -1,0 +1,23 @@
+<resources>
+
+    <style name="TextPrimary">
+        <item name="fontFamily">@font/lora</item>
+        <item name="android:textColor">?attr/appThemeTextPrimary</item>
+        <item name="android:textSize">18sp</item>
+    </style>
+
+    <style name="TextPrimaryCaps" parent="TextPrimary">
+        <item name="fontFamily">@font/lora</item>
+        <item name="textAllCaps">true</item>
+        <item name="android:letterSpacing">0.05</item>
+        <item name="android:textSize">18sp</item>
+    </style>
+
+    <style name="TextSecondary">
+        <item name="fontFamily">@font/lora_italic</item>
+        <item name="android:textColor">?attr/appThemeTextSecondary</item>
+        <item name="android:textSize">16sp</item>
+        <item name="android:textColorHint">?attr/appThemeTextSecondary</item>
+    </style>
+
+</resources>

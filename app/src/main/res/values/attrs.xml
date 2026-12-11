@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <attr name="appThemeBackground" format="color|reference" />
+    <attr name="appThemeSurface" format="color|reference" />
+    <attr name="appThemeTextPrimary" format="color|reference" />
+    <attr name="appThemeTextSecondary" format="color|reference" />
+    <attr name="appThemeStroke" format="color|reference" />
+    <attr name="appThemeAccent" format="color|reference" />
+</resources>

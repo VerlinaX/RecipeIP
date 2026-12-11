@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:height="40dp" android:viewportHeight="100"
+    android:viewportWidth="100" android:width="40dp">
+
+    <path
+        android:fillColor="?attr/appThemeSurface"
+        android:pathData="M0,0 H100 V100 H0 Z" />
+
+    <!-- Контур глаза -->
+    <path
+        android:fillColor="?attr/appThemeSurface"
+        android:strokeColor="?attr/appThemeStroke"
+        android:strokeWidth="4.5"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round"
+        android:pathData="M8,50 C22,32 38,24 50,24 C62,24 78,32 92,50 C78,68 62,76 50,76 C38,76 22,68 8,50 Z" />
+
+    <!-- Зрачок -->
+    <path
+        android:fillColor="?attr/appThemeStroke"
+        android:strokeColor="?attr/appThemeStroke"
+        android:strokeWidth="3"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round"
+        android:pathData="M50,38 C56.6,38 62,43.4 62,50 C62,56.6 56.6,62 50,62 C43.4,62 38,56.6 38,50 C38,43.4 43.4,38 50,38 Z" />
+
+    <!-- Ресницы сверху: начала вынесены на внешнюю сторону века -->
+    <path android:fillColor="?attr/appThemeSurface" android:strokeColor="?attr/appThemeStroke"
+        android:strokeWidth="4.5" android:strokeLineCap="round" android:strokeLineJoin="round"
+        android:pathData="M30,28 L24,19" />
+    <path android:fillColor="?attr/appThemeSurface" android:strokeColor="?attr/appThemeStroke"
+        android:strokeWidth="4.5" android:strokeLineCap="round" android:strokeLineJoin="round"
+        android:pathData="M50,22 L50,12" />
+    <path android:fillColor="?attr/appThemeSurface" android:strokeColor="?attr/appThemeStroke"
+        android:strokeWidth="4.5" android:strokeLineCap="round" android:strokeLineJoin="round"
+        android:pathData="M70,28 L76,19" />
+
+    <!-- Ресницы снизу -->
+    <path android:fillColor="?attr/appThemeSurface" android:strokeColor="?attr/appThemeStroke"
+        android:strokeWidth="4.5" android:strokeLineCap="round" android:strokeLineJoin="round"
+        android:pathData="M30,72 L24,81" />
+    <path android:fillColor="?attr/appThemeSurface" android:strokeColor="?attr/appThemeStroke"
+        android:strokeWidth="4.5" android:strokeLineCap="round" android:strokeLineJoin="round"
+        android:pathData="M50,78 L50,88" />
+    <path android:fillColor="?attr/appThemeSurface" android:strokeColor="?attr/appThemeStroke"
+        android:strokeWidth="4.5" android:strokeLineCap="round" android:strokeLineJoin="round"
+        android:pathData="M70,72 L76,81" />
+</vector>

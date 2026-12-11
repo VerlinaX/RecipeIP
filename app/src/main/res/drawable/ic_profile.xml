@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:height="40dp" android:viewportHeight="100"
+    android:viewportWidth="100" android:width="40dp">
+
+    <!-- Фон -->
+    <path
+        android:fillColor="?attr/appThemeSurface"
+        android:pathData="M0,0 H100 V100 H0 Z" />
+
+    <!-- Круглая рамка -->
+    <path
+        android:fillColor="?attr/appThemeSurface"
+        android:strokeColor="?attr/appThemeStroke"
+        android:strokeWidth="3"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round"
+        android:pathData="M50,8 C73.2,8 92,26.8 92,50 C92,73.2 73.2,92 50,92 C26.8,92 8,73.2 8,50 C8,26.8 26.8,8 50,8 Z" />
+
+    <!-- Голова -->
+    <path
+        android:fillColor="?attr/appThemeSurface"
+        android:strokeColor="?attr/appThemeStroke"
+        android:strokeWidth="3"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round"
+        android:pathData="M50,26 C57.7,26 64,32.3 64,40 C64,47.7 57.7,54 50,54 C42.3,54 36,47.7 36,40 C36,32.3 42.3,26 50,26 Z" />
+
+    <!-- Плечи (обрезаны по кругу) -->
+    <path
+        android:fillColor="?attr/appThemeSurface"
+        android:strokeColor="?attr/appThemeStroke"
+        android:strokeWidth="3"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round"
+        android:pathData="M24,80 C24,66 35,58 50,58 C65,58 76,66 76,80 Z" />
+</vector>

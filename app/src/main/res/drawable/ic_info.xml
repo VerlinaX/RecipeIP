@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:height="30dp" android:viewportHeight="100"
+    android:viewportWidth="100" android:width="30dp">
+
+    <!-- Фон -->
+    <path
+        android:fillColor="?attr/appThemeSurface"
+        android:pathData="M0,0 H100 V100 H0 Z" />
+
+    <!-- Круглая рамка -->
+    <path
+        android:fillColor="?attr/appThemeSurface"
+        android:strokeColor="?attr/appThemeStroke"
+        android:strokeWidth="3"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round"
+        android:pathData="M50,8 C73.2,8 92,26.8 92,50 C92,73.2 73.2,92 50,92 C26.8,92 8,73.2 8,50 C8,26.8 26.8,8 50,8 Z" />
+
+    <!-- Точка над «i» -->
+    <path
+        android:fillColor="?attr/appThemeStroke"
+        android:strokeColor="?attr/appThemeStroke"
+        android:strokeWidth="3"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round"
+        android:pathData="M50,33 C52.2,33 54,34.8 54,37 C54,39.2 52.2,41 50,41 C47.8,41 46,39.2 46,37 C46,34.8 47.8,33 50,33 Z" />
+
+    <!-- Стержень «i» -->
+    <path
+        android:fillColor="?attr/appThemeStroke"
+        android:strokeColor="?attr/appThemeStroke"
+        android:strokeWidth="3"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round"
+        android:pathData="M47,47 H53 V71 H47 Z" />
+</vector>
